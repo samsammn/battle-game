@@ -41,62 +41,62 @@ function showError(message) {
 /* ====== SPRITE DEFINITIONS ====== */
 const ASSETS = [
   { name: "idle", type: {
-      adult: { src: "assets/knight-adult/knight_1/Idle.png", frames: 4, fw: 67, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Idle.png", frames: 4, fw: 67, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Idle.png", frames: 4, fw: 67, scale: 1.3 },
       young: { src: "assets/knights/IDLE.png", frames: 7, fw: 96, scale: 2 } 
     } 
   },
   { name: "walk", type: {
-      adult: { src: "assets/knight-adult/knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
       young: { src: "assets/knights/WALK.png", frames: 8, fw: 96, scale: 2 } 
     } 
   },
   { name: "run", type: {
-      adult: { src: "assets/knight-adult/knight_1/Run.png", frames: 7, fw: 72, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Run.png", frames: 7, fw: 72, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Run.png", frames: 7, fw: 72, scale: 1.3 },
       young: { src: "assets/knights/RUN.png", frames: 8, fw: 96, scale: 2 } 
     } 
   },
   { name: "jump", type: {
-      adult: { src: "assets/knight-adult/knight_1/Jump.png", frames: 6, fw: 81, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Jump.png", frames: 6, fw: 81, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Jump.png", frames: 6, fw: 81, scale: 1.3 },
       young: { src: "assets/knights/JUMP.png", frames: 5, fw: 96, scale: 2 } 
     } 
   },
   { name: "attack", type: {
-      adult: { src: "assets/knight-adult/knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
       young: { src: "assets/knights/ATTACK.png", frames: 6, fw: 96, scale: 2 } 
     } 
   },
   { name: "death", type: {
-      adult: { src: "assets/knight-adult/knight_1/Dead.png", frames: 6, fw: 78, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Dead.png", frames: 6, fw: 78, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Dead.png", frames: 6, fw: 78, scale: 1.3 },
       young: { src: "assets/knights/DEATH.png", frames: 12, fw: 96, scale: 2 } 
     } 
   },
   { name: "defend", type: {
-      adult: { src: "assets/knight-adult/knight_1/Defend.png", frames: 5, fw: 77, scale: 1.3 },
-      adult2: { src: "assets/knight-adult/knight_2/Defend.png", frames: 5, fw: 77, scale: 1.3 },
-      adult3: { src: "assets/knight-adult/knight_3/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      adult: { src: "assets/knight-adult/Knight_1/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/Knight_2/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/Knight_3/Defend.png", frames: 5, fw: 77, scale: 1.3 },
       young: { src: "assets/knights/DEFEND.png", frames: 6, fw: 96, scale: 2 } 
     } 
   },
 
-  // { name: "idle", src: "assets/knight-adult/knight_1/Idle.png", frames: 4, fw: 67, scale: 1 },
-  // { name: "walk", src: "assets/knight-adult/knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1 },
-  // { name: "run", src: "assets/knight-adult/knight_1/Run.png", frames: 7, fw: 72, scale: 1 },
-  // { name: "jump", src: "assets/knight-adult/knight_1/Jump.png", frames: 6, fw: 81, scale: 1 },
-  // { name: "attack", src: "assets/knight-adult/knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1 },
-  // { name: "death", src: "assets/knight-adult/knight_1/Dead.png", frames: 6, fw: 78, scale: 1 },
-  // { name: "defend", src: "assets/knight-adult/knight_1/Defend.png", frames: 5, fw: 77, scale: 1 },
+  // { name: "idle", src: "assets/knight-adult/Knight_1/Idle.png", frames: 4, fw: 67, scale: 1 },
+  // { name: "walk", src: "assets/knight-adult/Knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1 },
+  // { name: "run", src: "assets/knight-adult/Knight_1/Run.png", frames: 7, fw: 72, scale: 1 },
+  // { name: "jump", src: "assets/knight-adult/Knight_1/Jump.png", frames: 6, fw: 81, scale: 1 },
+  // { name: "attack", src: "assets/knight-adult/Knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1 },
+  // { name: "death", src: "assets/knight-adult/Knight_1/Dead.png", frames: 6, fw: 78, scale: 1 },
+  // { name: "defend", src: "assets/knight-adult/Knight_1/Defend.png", frames: 5, fw: 77, scale: 1 },
 
   // Knight Little
   // { name: "idle", src: "assets/knights/IDLE.png", frames: 8 },
@@ -656,6 +656,19 @@ function handleVirtualKey(key, isDown) {
       if (currentPlayer.state !== "death" && !currentPlayer.playingOnce) {
         currentPlayer.playOnce("defend", { freezeLast: false })
       }
+    }
+    if (key.toLowerCase() === "c") {
+      if (currentPlayer.type === "young") {
+        currentPlayer.type = "adult"
+      } else if (currentPlayer.type === "adult") {
+        currentPlayer.type = "adult2"
+      } else if (currentPlayer.type === "adult2") {
+        currentPlayer.type = "adult3"
+      } else {
+        currentPlayer.type = "young"
+      }
+
+      sendChangeType(currentPlayer)
     }
   } else {
     if (["ArrowLeft", "ArrowRight"].includes(key)) {

@@ -26,7 +26,7 @@
     </div>
     <canvas id="gameCanvas" width="1000" height="500"></canvas>
     <div class="controls" id="info-controls">
-      <p>Controls: Arrow Keys (Move), Ctrl+Arrow (Run), Up (Jump), Z (Attack), X (Defend), K (Death Demo)</p>
+      <p>Controls: Arrow Keys (Move), Ctrl+Arrow (Run), Up (Jump), Z (Attack), X (Defend), C (Change Character)</p>
     </div>
     <div id="chat-container">
       <input id="chat-input" type="text" placeholder="Type message & press Enter..." maxlength="100" />
@@ -38,13 +38,14 @@
   <div class="mobile-controls" id="mobileControls">
     <div class="mobile-dpad">
       <div class="mobile-btn" id="btn-arrow-left" data-key="ArrowLeft">◀</div>
+      <div class="mobile-btn" id="btn-change" data-key="c">C</div>
       <div class="mobile-btn" id="btn-arrow-right" data-key="ArrowRight">▶</div>
     </div>
   </div>
   <div class="mobile-actions" id="mobileActions">
     <div class="action-btn" id="btn-atk" data-key="z">Atk</div>
     <div class="action-btn" id="btn-def" data-key="x">Def</div>
-    <div class="action-btn" id="btn-def" data-key="ArrowUp">Jump</div>
+    <div class="action-btn" id="btn-jump" data-key="ArrowUp">Jump</div>
   </div>
 
   <script src="assets/websocket.js"></script>
