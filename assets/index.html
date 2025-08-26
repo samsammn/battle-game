@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Knight Multiplayer Game</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="loginScreen" class="login-screen">
+    <div class="login-form">
+      <h1>Knight Multiplayer</h1>
+      <input type="text" id="playerName" placeholder="Enter your name" maxlength="50">
+      <button id="joinButton">Join Game</button>
+      <div id="loginError" class="error-message"></div>
+    </div>
+  </div>
+
+  <!-- Game Screen -->
+  <div id="gameScreen" class="game-container" style="display: none;">
+    <div class="game-info">
+      <span id="playerInfo">Player: <span id="currentPlayerName"></span></span>
+      <span id="playersCount">Players Online: 0</span>
+      <button id="leaveButton">Leave Game</button>
+    </div>
+    <canvas id="gameCanvas" width="1000" height="500"></canvas>
+    <div class="controls" id="info-controls">
+      <p>Controls: Arrow Keys (Move), Ctrl+Arrow (Run), Up (Jump), Z (Attack), X (Defend), K (Death Demo)</p>
+    </div>
+    <div id="chat-container">
+      <input id="chat-input" type="text" placeholder="Type message & press Enter..." maxlength="100" />
+    </div>
+    
+  </div>
+
+  <!-- Mobile Controls -->
+  <div class="mobile-controls" id="mobileControls">
+    <div class="mobile-dpad">
+      <div class="mobile-btn" id="btn-arrow-left" data-key="ArrowLeft">◀</div>
+      <div class="mobile-btn" id="btn-arrow-right" data-key="ArrowRight">▶</div>
+    </div>
+  </div>
+  <div class="mobile-actions" id="mobileActions">
+    <div class="action-btn" id="btn-atk" data-key="z">Atk</div>
+    <div class="action-btn" id="btn-def" data-key="x">Def</div>
+    <div class="action-btn" id="btn-def" data-key="ArrowUp">Jump</div>
+  </div>
+
+  <script src="assets/websocket.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
