@@ -13,13 +13,26 @@ import (
 	"time"
 )
 
+var MAINTENANCE = false
+
 func assetsHandler() http.Handler {
 	fs := http.FileServer(http.Dir("assets"))
 	return http.StripPrefix("/assets/", fs)
 }
 
 func indexHandler(w http.ResponseWriter, r *http.Request) {
-	tmpl := template.Must(template.ParseFiles("assets/index.html"))
+	var tmpl *template.Template
+
+	var mt = r.URL.Query().Get("maintenance")
+	if mt != "" {
+		MAINTENANCE = true
+	}
+
+	if MAINTENANCE {
+		tmpl = template.Must(template.ParseFiles("assets/maintenance.html"))
+	} else {
+		tmpl = template.Must(template.ParseFiles("assets/index.html"))
+	}
 
 	err := tmpl.Execute(w, nil)
 	if err != nil {
