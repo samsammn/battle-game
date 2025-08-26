@@ -419,7 +419,7 @@ function gameLoop() {
     player.draw()
   })
 
-  requestAnimationFrame(gameLoop)
+  animationID = requestAnimationFrame(gameLoop)
 }
 
 /* ====== MULTIPLAYER SYNC ====== */

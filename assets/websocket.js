@@ -1,10 +1,11 @@
-// const WS_URL = "ws://localhost:8000/ws"
-const WS_URL = "wss://162ec669be4d.ngrok-free.app/ws"
+const WS_URL = "ws://localhost:8000/ws"
+// const WS_URL = "wss://samsam.my.id/ws"
 
 let websocket = null // Ganti EventSource dengan WebSocket
 
 // Game State
 let currentPlayer = null
+let animationID = null
 let allPlayers = {}
 let gameStarted = false
 
@@ -38,7 +39,7 @@ function startWebSocketConnection(onOpenCallback) {
 
   websocket.onopen = () => {
     if (onOpenCallback) {
-        onOpenCallback()
+      onOpenCallback()
     }
 
     console.log("[v0] WebSocket connection opened")
@@ -67,7 +68,10 @@ function startWebSocketConnection(onOpenCallback) {
           gameScreen.style.display = "block"
           gameStarted = true
 
-          requestAnimationFrame(gameLoop)
+          if (!animationID) {
+            animationID = requestAnimationFrame(gameLoop)
+          }
+
           break
         case "players_update":
           updatePlayersFromWebSocket(data.data)
