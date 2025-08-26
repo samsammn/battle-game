@@ -8,6 +8,7 @@ import (
 type Player struct {
 	ID             int        `json:"id"`
 	Name           string     `json:"name"`
+	Type           string     `json:"type"`
 	X              float64    `json:"x"`
 	Y              float64    `json:"y"`
 	Direction      int        `json:"direction"`
@@ -55,6 +56,7 @@ type JoinGameRequest struct {
 
 type UpdatePlayerRequest struct {
 	ID         int     `json:"id"`
+	Type       string  `json:"type"`
 	X          float64 `json:"x"`
 	Y          float64 `json:"y"`
 	Direction  int     `json:"direction"`

@@ -176,6 +176,24 @@ func (h *WebSocketHandler) readLoop(conn *websocket.Conn) {
 			for playerConn := range h.clients {
 				h.sendPlayersToClient(playerConn)
 			}
+		case "changeType":
+			dataBytes, _ := json.Marshal(msg.Data)
+			var updateReq models.UpdatePlayerRequest
+			if err := json.Unmarshal(dataBytes, &updateReq); err != nil {
+				log.Println("Invalid player_update data:", err)
+				continue
+			}
+
+			// Gunakan PlayerID langsung karena sekarang int
+			playerID := msg.PlayerID
+
+			if _, err := h.playerService.UpdatePlayer(playerID, &updateReq); err != nil {
+				log.Println("UpdatePlayer error:", err)
+			}
+
+			for playerConn := range h.clients {
+				h.sendPlayersToClient(playerConn)
+			}
 		case "chat":
 			playerID := msg.PlayerID
 			chat := msg.Chat

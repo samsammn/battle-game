@@ -36,7 +36,9 @@ func (ps *PlayerService) JoinGame(name string) (*models.APIResponse, error) {
 		if p.Name == name {
 			p.IsOnline = true
 			p.State = "idle"
+			p.Type = "young"
 			p.LastUpdate = time.Now()
+
 			return &models.APIResponse{
 				Success: true,
 				Player:  p,
@@ -54,6 +56,7 @@ func (ps *PlayerService) JoinGame(name string) (*models.APIResponse, error) {
 	player := &models.Player{
 		ID:         id,
 		Name:       name,
+		Type:       "young",
 		X:          float64(x),
 		Y:          450,
 		Direction:  1,
@@ -108,6 +111,7 @@ func (ps *PlayerService) UpdatePlayer(id int, data *models.UpdatePlayerRequest) 
 	if inKnockback {
 		player.Direction = data.Direction
 		player.State = data.State
+		player.Type = data.Type
 		player.FrameIndex = data.FrameIndex
 		player.LastUpdate = time.Now()
 	} else {
@@ -115,6 +119,7 @@ func (ps *PlayerService) UpdatePlayer(id int, data *models.UpdatePlayerRequest) 
 		player.Y = data.Y
 		player.Direction = data.Direction
 		player.State = data.State
+		player.Type = data.Type
 		player.FrameIndex = data.FrameIndex
 		player.LastUpdate = time.Now()
 		player.KnockbackUntil = nil

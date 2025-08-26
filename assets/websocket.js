@@ -159,6 +159,17 @@ async function sendUpdatePlayerData(playerData) {
     )
   }
 }
+async function sendChangeType(playerData) {
+  if (websocket && websocket.readyState === WebSocket.OPEN) {
+    websocket.send(
+      JSON.stringify({
+        type: "changeType",
+        data: playerData,
+        player_id: playerData.id,
+      }),
+    )
+  }
+}
 
 async function sendGetPlayersData() {
   if (websocket && websocket.readyState === WebSocket.OPEN) {

@@ -40,23 +40,83 @@ function showError(message) {
 
 /* ====== SPRITE DEFINITIONS ====== */
 const ASSETS = [
-  { name: "idle", src: "assets/knights/IDLE.png", frames: 8 },
-  { name: "walk", src: "assets/knights/WALK.png", frames: 8 },
-  { name: "run", src: "assets/knights/RUN.png", frames: 8 },
-  { name: "jump", src: "assets/knights/JUMP.png", frames: 5 },
-  { name: "attack", src: "assets/knights/ATTACK.png", frames: 6 },
-  { name: "death", src: "assets/knights/DEATH.png", frames: 12 },
-  { name: "defend", src: "assets/knights/DEFEND.png", frames: 6 },
+  { name: "idle", type: {
+      adult: { src: "assets/knight-adult/knight_1/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Idle.png", frames: 4, fw: 67, scale: 1.3 },
+      young: { src: "assets/knights/IDLE.png", frames: 7, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "walk", type: {
+      adult: { src: "assets/knight-adult/knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Walk.png", frames: 3, fw: 74.9, scale: 1.3 },
+      young: { src: "assets/knights/WALK.png", frames: 8, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "run", type: {
+      adult: { src: "assets/knight-adult/knight_1/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Run.png", frames: 7, fw: 72, scale: 1.3 },
+      young: { src: "assets/knights/RUN.png", frames: 8, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "jump", type: {
+      adult: { src: "assets/knight-adult/knight_1/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Jump.png", frames: 6, fw: 81, scale: 1.3 },
+      young: { src: "assets/knights/JUMP.png", frames: 5, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "attack", type: {
+      adult: { src: "assets/knight-adult/knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Attack 3.png", frames: 4, fw: 104, scale: 1.3 },
+      young: { src: "assets/knights/ATTACK.png", frames: 6, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "death", type: {
+      adult: { src: "assets/knight-adult/knight_1/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Dead.png", frames: 6, fw: 78, scale: 1.3 },
+      young: { src: "assets/knights/DEATH.png", frames: 12, fw: 96, scale: 2 } 
+    } 
+  },
+  { name: "defend", type: {
+      adult: { src: "assets/knight-adult/knight_1/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      adult2: { src: "assets/knight-adult/knight_2/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      adult3: { src: "assets/knight-adult/knight_3/Defend.png", frames: 5, fw: 77, scale: 1.3 },
+      young: { src: "assets/knights/DEFEND.png", frames: 6, fw: 96, scale: 2 } 
+    } 
+  },
+
+  // { name: "idle", src: "assets/knight-adult/knight_1/Idle.png", frames: 4, fw: 67, scale: 1 },
+  // { name: "walk", src: "assets/knight-adult/knight_1/Walk.png", frames: 3, fw: 74.9, scale: 1 },
+  // { name: "run", src: "assets/knight-adult/knight_1/Run.png", frames: 7, fw: 72, scale: 1 },
+  // { name: "jump", src: "assets/knight-adult/knight_1/Jump.png", frames: 6, fw: 81, scale: 1 },
+  // { name: "attack", src: "assets/knight-adult/knight_1/Attack 3.png", frames: 4, fw: 104, scale: 1 },
+  // { name: "death", src: "assets/knight-adult/knight_1/Dead.png", frames: 6, fw: 78, scale: 1 },
+  // { name: "defend", src: "assets/knight-adult/knight_1/Defend.png", frames: 5, fw: 77, scale: 1 },
+
+  // Knight Little
+  // { name: "idle", src: "assets/knights/IDLE.png", frames: 8 },
+  // { name: "walk", src: "assets/knights/WALK.png", frames: 8, fw: 96, scale: 2 },
+  // { name: "run", src: "assets/knights/RUN.png", frames: 8, fw: 96, scale: 2 },
+  // { name: "jump", src: "assets/knights/JUMP.png", frames: 5, fw: 96, scale: 2 },
+  // { name: "attack", src: "assets/knights/ATTACK.png", frames: 6, fw: 96, scale: 2 },
+  // { name: "death", src: "assets/knights/DEATH.png", frames: 12, fw: 96, scale: 2 },
+  // { name: "defend", src: "assets/knights/DEFEND.png", frames: 6, fw: 96, scale: 2 },
 ]
 
 const animations = {}
-const SCALE = 2
+const SCALE = 1
 
 /* ====== PLAYER CLASS ====== */
 class Player {
   constructor(data) {
     this.id = data.id
     this.name = data.name
+    this.type = "young"
     this.x = Number.parseFloat(data.x) || 200
     this.y = Number.parseFloat(data.y) || 450
     this.targetX = 0
@@ -80,10 +140,10 @@ class Player {
     // Animation speeds
     this.speeds = {
       idle: 8,
-      walk: 6,
-      run: 3,
+      walk: 10,
+      run: 6,
       jump: 7,
-      attack: 5,
+      attack: 6,
       death: 4,
       defend: 4,
     }
@@ -113,6 +173,7 @@ class Player {
       this.targetY = Number.parseFloat(serverData.y)
       this.direction = Number.parseInt(serverData.direction)
       this.state = serverData.state
+      this.type = serverData.type
       this.frameIndex = Number.parseInt(serverData.frame_index)
     }
 
@@ -140,8 +201,8 @@ class Player {
     }
 
     // Horizontal movement and bounds
-    const anim = animations[this.state]
-    const drawW = anim.fw * SCALE
+    const anim = animations[this.state][this.type]
+    const drawW = anim.fw * anim.scale
     this.x += this.vx
     if (this.x < 0) this.x = 0
     if (this.x + drawW > canvas.width) this.x = canvas.width - drawW
@@ -165,7 +226,7 @@ class Player {
   }
 
   updateFrame() {
-    const anim = animations[this.state]
+    const anim = animations[this.state][this.type]
     const max = anim.frames
 
     this.frameTimer++
@@ -197,13 +258,13 @@ class Player {
   }
 
   draw() {
-    const anim = animations[this.state]
+    const anim = animations[this.state][this.type]
     const fw = anim.fw,
       fh = anim.fh
     const sx = this.frameIndex * fw
     const sy = 0
-    const dw = fw * SCALE
-    const dh = fh * SCALE
+    const dw = fw * anim.scale
+    const dh = fh * anim.scale
 
     // Draw sprite
     ctx.save()
@@ -337,6 +398,19 @@ window.addEventListener("keydown", (e) => {
       currentPlayer.playOnce("defend", { freezeLast: false })
     }
   }
+  if (e.key.toLowerCase() === "c") {
+    if (currentPlayer.type === "young") {
+      currentPlayer.type = "adult"
+    } else if (currentPlayer.type === "adult") {
+      currentPlayer.type = "adult2"
+    } else if (currentPlayer.type === "adult2") {
+      currentPlayer.type = "adult3"
+    } else {
+      currentPlayer.type = "young"
+    }
+
+    sendChangeType(currentPlayer)
+  }
 })
 
 window.addEventListener("keyup", (e) => {
@@ -439,6 +513,7 @@ function syncWithServer() {
       id: currentPlayer.id,
       x: currentPlayer.x,
       y: currentPlayer.y,
+      type: currentPlayer.type,
       direction: currentPlayer.direction,
       state: currentPlayer.state,
       frame_index: currentPlayer.frameIndex,
@@ -524,21 +599,26 @@ window.addEventListener("unload", async () => {
 ;(async function init() {
   try {
     const loaded = await Promise.all(
-      ASSETS.map(async (a) => {
-        const img = await loadImage(a.src)
-        let frames = a.frames
-        let fw = Math.floor(img.width / a.frames)
+      ASSETS.map(async (asset) => {
+        const data = Object.fromEntries(
+            await Promise.all(
+            Object.entries(asset.type).map(async ([key, a]) => {
+              const img = await loadImage(a.src)
 
-        if (a.name === "idle") {
-          fw = 96
-          frames = 7
-        }
+              let frames = a.frames
+              let fw = a.fw
+              let scale = a.scale
+              let fh = img.height
+              // let fh = img.height
+              
+              return [key, { image: img, frames, fw, fh, scale }]
+            })
+          )
+        )
 
-        const fh = img.height
-        return [a.name, { image: img, frames: frames, fw, fh }]
+        return [asset.name, data]
       }),
     )
-
     loaded.forEach(([name, data]) => (animations[name] = data))
     console.log("All sprites loaded successfully")
   } catch (err) {
